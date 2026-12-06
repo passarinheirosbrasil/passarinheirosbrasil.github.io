@@ -47,6 +47,13 @@ main{width:100%;max-width:440px;padding:22px 22px 18px;display:flex;flex-directi
 .redes svg{width:20px;height:20px}
 footer{flex:none;width:100%;max-width:440px;padding:18px 22px 28px;text-align:center;font-size:13px;line-height:1.5;color:#7d8a81}
 </style>
+<!-- Meta Pixel: PB - Pixel Passarinheiros Brasil -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1490389479722107');
+fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1490389479722107&ev=PageView&noscript=1"></noscript>
 </head>
 <body>
 <header class="topo">
@@ -80,5 +87,12 @@ footer{flex:none;width:100%;max-width:440px;padding:18px 22px 28px;text-align:ce
   Passarinheiros Brasil · Ofertas de produtos da Shopee para quem cria passarinho.<br>
   Não vendemos aves. Os preços podem mudar a qualquer momento.
 </footer>
+<script>
+// Clique no botão do grupo vira evento "Lead" no pixel; espera um instante para o evento sair antes de abrir o WhatsApp
+document.getElementById('entrar').addEventListener('click',function(e){
+  var url=this.href;
+  if(window.fbq){fbq('track','Lead',{content_name:'Entrar no grupo'});e.preventDefault();setTimeout(function(){location.href=url;},350);}
+});
+</script>
 </body>
 </html>
