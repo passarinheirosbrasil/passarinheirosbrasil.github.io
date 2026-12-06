@@ -17,17 +17,17 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%}
 body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--tinta);background-color:#f1f6e9;background-image:radial-gradient(rgba(13,107,52,.09) 1.2px,transparent 1.4px);background-size:20px 20px;display:flex;flex-direction:column;align-items:center;min-height:100%;-webkit-font-smoothing:antialiased}
-.topo{position:relative;width:100%;display:flex;justify-content:center;padding:30px 22px 46px;color:#fff;text-align:center;overflow:hidden;
+.topo{position:relative;flex:none;width:100%;display:flex;justify-content:center;padding:30px 22px 46px;color:#fff;text-align:center;overflow:hidden;
   background:radial-gradient(90% 70% at 50% -10%,rgba(255,210,31,.32),transparent 60%),radial-gradient(70% 60% at 100% 100%,rgba(37,211,102,.25),transparent 70%),linear-gradient(170deg,#118a43 0%,#0d6b34 48%,#08481f 100%);
   border-radius:0 0 50% 50%/0 0 34px 34px;box-shadow:0 14px 30px -18px rgba(8,72,31,.7)}
 .topo::before{content:"";position:absolute;inset:0;opacity:.09;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='%23ffffff'%3E%3Cpath d='M20 30c10-14 28-14 34-2-12-2-22 2-34 2z'/%3E%3Cpath d='M78 86c10-14 28-14 34-2-12-2-22 2-34 2z'/%3E%3Ccircle cx='96' cy='24' r='3'/%3E%3Ccircle cx='30' cy='92' r='2.5'/%3E%3C/g%3E%3C/svg%3E");background-size:120px 120px}
 .topo .in{position:relative;max-width:440px;display:flex;flex-direction:column;align-items:center}
-.logo{width:172px;height:172px;border-radius:50%;background:#fff;border:5px solid #fff;box-shadow:0 0 0 3px var(--amarelo),0 16px 34px -12px rgba(0,0,0,.45)}
+.logo{display:block;width:180px;height:180px;filter:drop-shadow(0 12px 18px rgba(0,0,0,.35))}
 h1{margin-top:18px;font-size:28px;line-height:1.15;font-weight:800;letter-spacing:-.01em;text-shadow:0 2px 10px rgba(0,0,0,.18)}
 h1 span{color:var(--amarelo);display:block}
 .sub{margin-top:10px;font-size:18px;line-height:1.4;color:#d9f2e0}
 .sub b{color:#fff}
-main{width:100%;max-width:440px;padding:22px 22px 18px;display:flex;flex-direction:column;align-items:center;text-align:center;flex:1}
+main{width:100%;max-width:440px;padding:22px 22px 18px;display:flex;flex-direction:column;align-items:center;text-align:center;flex:1 0 auto}
 .lista{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
 .lista span{background:#fff;border:1.5px solid #cfe3c6;border-radius:999px;padding:6px 13px;font-size:15px;font-weight:700;color:var(--verde);box-shadow:0 1px 2px rgba(13,107,52,.08)}
 .btn{margin-top:26px;width:100%;display:flex;align-items:center;justify-content:center;gap:12px;background:var(--wa);color:#fff;text-decoration:none;font-size:21px;font-weight:800;padding:20px 18px;border-radius:16px;box-shadow:0 8px 0 var(--wa2),0 14px 28px -8px rgba(37,211,102,.6);position:relative;-webkit-tap-highlight-color:transparent}
@@ -45,13 +45,13 @@ main{width:100%;max-width:440px;padding:22px 22px 18px;display:flex;flex-directi
 .redes{margin-top:26px;display:flex;gap:12px;justify-content:center}
 .redes a{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--tinta);font-weight:700;font-size:15px;background:#fff;border:1.5px solid #dde7e0;border-radius:999px;padding:9px 15px}
 .redes svg{width:20px;height:20px}
-footer{width:100%;max-width:440px;padding:18px 22px 28px;text-align:center;font-size:13px;line-height:1.5;color:#7d8a81}
+footer{flex:none;width:100%;max-width:440px;padding:18px 22px 28px;text-align:center;font-size:13px;line-height:1.5;color:#7d8a81}
 </style>
 </head>
 <body>
 <header class="topo">
   <div class="in">
-    <img class="logo" src="logo.jpg" width="172" height="172" alt="Passarinheiros Brasil">
+    <img class="logo" src="logo.png" width="180" height="180" alt="Passarinheiros Brasil">
     <h1>Grupo de Ofertas <span>Passarinheiros Brasil</span></h1>
     <p class="sub">Promoções para quem cria passarinho, <b>direto no seu WhatsApp</b>.</p>
   </div>
